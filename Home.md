@@ -1,2 +1,2 @@
 Welcome to the JDFW wiki!
-[Screenshots](../Screenshots)
+[Screenshots](Screenshots)
